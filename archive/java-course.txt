@@ -8,7 +8,7 @@ Chapter 1 : Java Basics & Syntax
 
 Chapter 2 : Strings
     Concepts : 13 and 14
-    Practice Lecture : 15
+    Practice : 15
 
 Chapter 3 : Conditionals & Decision Making
     Concepts : 16 to 18
@@ -17,15 +17,15 @@ Chapter 3 : Conditionals & Decision Making
 
 Chapter 4 : Loops & Iteration
     Concepts : 21 to 24
-    Practice Lecture : 25
+    Practice : 25
 
 Chapter 5 : Arrays & Data Handling
     Concepts : 26 to 28
-    Practice Lecture : 29
+    Practice : 29
 
 Chapter 6 : Methods & Recursion
     Concepts : 31 to 34
-    Practice Lecture : 35
+    Practice : 35
 
 Chapter 7 : OOP Fundamentals
     Concepts : 36 to 38, 40 and 42
@@ -48,7 +48,7 @@ Chapter 10 : Packages & Access Control
 
 Chapter 11 : Multithreading
     Concepts : 69 to 75
-    Practice Lecture : 76
+    Practice : 76
 
 Chapter 12 : Errors & Exception Handling
     Concepts : 78 to 85
@@ -66,8 +66,8 @@ Chapter 15 : Documentation & Modern Java Features
     Concepts : 105 to 110
 
 Chapter 16 : File Handling
-    Lecture : 111
-    Practice Lecture : 112
+    Concepts : 111
+    Practice : 112
 
 Chapter 17 : Integrated Mini Project
     Exercise : 104 and 113

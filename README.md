@@ -5,7 +5,7 @@ Structured Java learning roadmap based on CodeWithHarry Java playlist.
 Features:
 - Chapter-wise grouped learning
 - Progress tracking
-- Clickable lecture links
+- Clickable video links
 - Git-based version history
 
 Main File:
