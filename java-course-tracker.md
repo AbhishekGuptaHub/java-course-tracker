@@ -1,12 +1,12 @@
 # Java Course
 
-### Progress: 0 / 113 Completed
+### Progress: 2 / 113 Completed
 
 <br>
 
 ## Chapter 0 : Setup, IDE, Documentation & Java Ecosystem
 ### Concepts
-- [ ] [Introduction to Java + Installing Java JDK and IntelliJ IDEA for Java](https://www.youtube.com/watch?v=ntLJmHOJ0ME)
+- [x] [Introduction to Java + Installing Java JDK and IntelliJ IDEA for Java](https://www.youtube.com/watch?v=ntLJmHOJ0ME)
 - [ ] [How to Make IntelliJ IDEA look Amazing!](https://www.youtube.com/watch?v=1etC1g0HNBg)
 - [ ] [Interpreted vs Compiled Languages!](https://www.youtube.com/watch?v=jtXJP_BqXes)
 - [ ] [Is Java interpreted or compiled?](https://www.youtube.com/watch?v=luxOkCvJBcQ)
@@ -15,7 +15,7 @@
 
 ## Chapter 1 : Java Basics & Syntax
 ### Concepts
-- [ ] [Basic Structure of a Java Program: Understanding our First Java Hello World Program](https://www.youtube.com/watch?v=zIdg7hkqNE0)
+- [x] [Basic Structure of a Java Program: Understanding our First Java Hello World Program](https://www.youtube.com/watch?v=zIdg7hkqNE0)
 - [ ] [Java Tutorial: Variables and Data Types in Java Programming](https://www.youtube.com/watch?v=X0zdAG7gfgs)
 - [ ] [Java Tutorial: Literals in Java](https://www.youtube.com/watch?v=b2VJmyarV3I)
 - [ ] [Java Tutorial: Getting User Input in Java](https://www.youtube.com/watch?v=HRfmLqqvzUs)
